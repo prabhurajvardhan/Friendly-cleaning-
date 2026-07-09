@@ -1,0 +1,6 @@
+{
+  "name": "Friendly's Cleaning",
+  "description": "Professional solar and window cleaning services",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
